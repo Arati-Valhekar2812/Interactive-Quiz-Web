@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <div class="quiz-header">
+            <h1>Tech Quiz Challenge💡</h1>
+            <p>Challenge your Mind, Prove Your Knowledge!</p>
+        </div>
+        
+    <div class="quiz-content">
+
+         <div id="start-screen">
+             <button id="start-btn">Select Your Quiz Category</button>
+         </div>
+
+         <div id="category-screen">
+            <div class="category-layout">
+                 <div class="girl-section">
+                       <img src="image/Girl.png" alt="Girl with laptop">
+                 </div>
+              <div id="category-btn">
+                   <button class="category-btn js-card" data-category="js">
+                    <span class="category-icon">💻</span>
+                    <span class="category-name">JavaScript Quiz</span>
+                   </button>
+                   <button class="category-btn java-card" data-category="java">
+                    <span class="category-icon">☕</span>
+                    <span class="category-name">Java Quiz</span>
+                   </button>
+                   <button class="category-btn c-card" data-category="c">
+                   <span class="category-icon">🧑‍💻</span>
+                   <span class="category-name">C - Programming</span>
+                   </button>
+                   <button class="category-btn html-card" data-category="html">
+                   <span class="category-icon">🌐</span>
+                   <span class="category-name">HTML Quiz</span>
+                   </button>
+                   <button class="category-btn css-card" data-category="css">
+                   <span class="category-icon">🎨</span>
+                   <span class="category-name">CSS Quiz</span> 
+                   </button>
+                   <button class="category-btn eng-card" data-category="eng">
+                   <span class="category-icon">📚</span>
+                   <span class="category-name">English Quiz</span>
+                   </button>
+                   <button class="category-btn math-card" data-category="math">
+                    <span class="category-icon">🧮</span>
+                    <span class="category-name">Appitude Quiz</span>
+                   </button>
+                   <button class="category-btn gen-card" data-category="general">
+                   <span class="category-icon">🌍</span>
+                   <span class="category-name">General Knowledge</span>
+                   </button>
+
+                   <button class="category-btn comp-card" data-category="computer">
+                    <span class="category-icon">🖥️</span>
+                    <span class="category-name">Computer Knowledge</span>
+                   </button>
+                </div>
+            </div>
+         </div>
+
+         <div id="quiz-screen">
+             
+              <div id="timer">Time: 30s</div>
+
+            <div id="question">Question</div>
+
+            <div id="option">
+               <button class="option">Option1</button>
+               <button class="option">Option2</button>
+               <button class="option">Option3</button>
+               <button class="option">Option4</button>
+            </div>
+          <button id="next-btn">Next</button>
+          <button id="submit-btn">Submit</button>
+         </div>
+
+        <div id="result-screen">
+
+             <div class="progress-info">
+                    <span>Progress</span>
+                    <span id="progress-text">0%</span>
+               </div>
+
+              <div id="progress-container">
+                    <div id="progress-bar"></div>
+              </div>
+
+            <h2>Quiz Completeled!</h2>
+            <h3 id="score">Your Score: 0</h3>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+</div>
+    
+    <script src="Logic.js"></script>
+</body>
+</html>

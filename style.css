@@ -1,0 +1,375 @@
+
+body {
+  /* background: linear-gradient(#a18cd1,#fbc2eb) ;*/
+    background-image: url("image/wallpaper.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.quiz-container {
+    background-color: #FFE5C2;
+    width: 90%;
+    max-width: 800px;
+    min-height: 450px;
+    margin: 50px auto;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+   /* padding: 25px;
+    box-sizing: border-box;*/
+}
+
+.quiz-header {
+    background: linear-gradient(135deg, #6495ED, #9370DB);
+    text-align: center;
+    padding: 25px;
+}
+
+.quiz-header h1 {
+    font-family: 'Pacifico', cursive ;
+    color: white;
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.quiz-header p {
+    font-family: 'Pacifico', cursive ;
+    color: #F3EFFF;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+.quiz-content {
+    padding: 25px;
+}
+
+#quiz-screen {
+    display: none;
+}
+/*question*/
+
+#question {
+    font-family: 'Pacifico', cursive ;
+    color: #34304A;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+/*option*/
+#option {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.option {
+    font-family: 'Pacifico', cursive ;
+    background-color: #F4F1FF;
+    color: #4B4663;
+    border: 1px solid #D8D2F0;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover {
+    background-color: #E0D7FF;
+    transform: translateY(-2px);
+}
+
+/*All Main Buttons*/
+#start-btn {
+     cursor: pointer;
+     transition: 0.3s;
+}
+
+/* Start Button */
+#start-btn {
+    font-family: 'Pacifico', cursive ;
+    background: linear-gradient(135deg, #6495ED, #9370DB);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 17px; 
+   
+}
+
+#start-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    display: block; 
+    width: fit-content;
+    margin: 0 auto; 
+}
+
+/*Next Button*/
+#next-btn {
+    font-family: 'Pacifico', cursive ;
+    background-color: #9370DB;
+    color: white;
+    padding: 12px, 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+#submit-btn {
+    font-family: 'Pacifico', cursive ;
+    background-color: #9370DB;
+    color: white;
+    padding: 12px, 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+#restart-btn {
+    font-family: 'Pacifico', cursive ;
+    background-color: #7B68EE;
+    color: white;
+    padding: 12px, 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+#start-btn:hover,
+#next-btn:hover,
+#restart-btn:hover {
+    background-color: #6A4C93;
+    transform: scale(1.05);
+}
+
+#result-screen h2{
+    font-family: 'Pacifico', cursive ;
+}
+
+#score {
+    font-family: 'Pacifico', cursive ;
+    color: #9370DB;
+    font-size: 25px;
+}
+
+#result-screen {
+    text-align: center;
+    color:#34304A;
+    display: none;
+}
+
+.selected {
+    background-color: purple !important;
+    color: white !important;
+}
+
+.Correct {
+    background-color: purple;
+    color: white;
+}
+
+.Incorrect {
+    background-color: red;
+    color:white;
+}
+
+/*category selction */
+#category-screen {
+    background-image: url("image/wallpaper.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    border-radius: 0;
+    overflow-y: auto;
+    padding: 35px;
+    box-sizing: border-box;
+    z-index: 1000;
+    display: none;
+}
+
+/* category button display*/
+.category-btn {
+    font-family: 'Pacifico', cursive ;
+    height: 150px;
+    border-radius: 25px;
+    border: 2px solid #D8D2F0;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.3s;
+}
+
+#category-btn {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.category-icon {
+     font-size: 45px;
+     margin-bottom: 12px;
+}
+
+.category-btn:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+/*progress bar design*/
+#progress-container {
+    width: 100%;
+    height: 20px;
+    background-color: #D8D2F0;
+    border-radius: 10px;
+}
+
+#progress-bar{
+    width: 0px;
+    height: 100%;
+    background-color: rgb(124, 62, 124);
+    border-radius: 10px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/*Timer*/
+#timer {
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(129, 31, 129);
+    margin-bottom: 15px;
+}
+
+.js-card {
+    background: #DCD6FF;
+}
+
+.java-card {
+    background: #FFE0D6;
+}
+
+.c-card {
+    background: #D6E9FF;
+}
+
+.html-card {
+   background:  #FFE5C2;
+}
+
+.css-card {
+    background: #D6F5E3;
+}
+
+.eng-card {
+    background: #FFDCEC;
+}
+
+.math-card {
+    background: #FFF2C6;
+}
+
+.gen-card {
+    background: #D8F0F5;
+}
+
+.comp-card {
+    background: #E9DFFF;
+}
+
+/*Girl img */
+.girl-section {
+    flex: 0 0 38%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.category-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    width: 100%;
+    height: 100%;
+}
+
+.girl-section img {
+    width: 100%;
+    max-width: 480px;
+    max-height: 80vh;
+    height: auto;
+    object-fit: contain;
+}
+
+/*For mobile display */
+@media (max-width: 768px) {
+
+    #category-screen {
+        padding: 15px;
+    }
+
+    .category-layout {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .girl-section {
+        width: 100%;
+        flex: none;
+    }
+
+    .girl-section img {
+        max-width: 180px;
+        max-height: 200px;
+    }
+
+    #category-btn {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .category-btn {
+        height: 110px;
+        font-size: 13px;
+    }
+
+    .category-icon {
+        font-size: 30px;
+    }
+}
